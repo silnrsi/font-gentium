@@ -1,16 +1,79 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="LtnSmAngW" format="2">
-  <advance width="1476"/>
+  <advance width="1572"/>
   <unicode hex="A7C3"/>
   <anchor x="745" y="-100" name="L"/>
   <anchor x="765" y="1050" name="U"/>
   <outline>
-    <component base="LtnSmW"/>
+    <contour>
+      <point x="1163" y="930" type="curve" smooth="yes"/>
+      <point x="880" y="930"/>
+      <point x="723" y="699"/>
+      <point x="496" y="267" type="curve"/>
+      <point x="556" y="252" type="line"/>
+      <point x="381" y="785" type="line"/>
+      <point x="372" y="810"/>
+      <point x="376" y="834"/>
+      <point x="456" y="847" type="curve"/>
+      <point x="456" y="930" type="line"/>
+      <point x="10" y="930" type="line"/>
+      <point x="10" y="847" type="line"/>
+      <point x="76" y="832"/>
+      <point x="111" y="809"/>
+      <point x="119" y="785" type="curve" smooth="yes"/>
+      <point x="391" y="-30" type="line"/>
+      <point x="426" y="-23"/>
+      <point x="504" y="5"/>
+      <point x="534" y="59" type="curve" smooth="yes"/>
+      <point x="836" y="606"/>
+      <point x="971" y="818"/>
+      <point x="1113" y="818" type="curve" smooth="yes"/>
+      <point x="1208" y="818"/>
+      <point x="1229" y="767"/>
+      <point x="1229" y="692" type="curve" smooth="yes"/>
+      <point x="1229" y="633"/>
+      <point x="1197" y="552"/>
+      <point x="1080" y="520" type="curve"/>
+      <point x="1093" y="460" type="line"/>
+      <point x="1107" y="463"/>
+      <point x="1119" y="464"/>
+      <point x="1125" y="464" type="curve" smooth="yes"/>
+      <point x="1190" y="464"/>
+      <point x="1268" y="391"/>
+      <point x="1268" y="253" type="curve" smooth="yes"/>
+      <point x="1268" y="121"/>
+      <point x="1187" y="71"/>
+      <point x="1135" y="71" type="curve" smooth="yes"/>
+      <point x="1124" y="71"/>
+      <point x="1107" y="78"/>
+      <point x="1098" y="108" type="curve" smooth="yes"/>
+      <point x="849" y="930" type="line"/>
+      <point x="565" y="930" type="line"/>
+      <point x="565" y="847" type="line"/>
+      <point x="611" y="843"/>
+      <point x="644" y="818"/>
+      <point x="654" y="785" type="curve" smooth="yes"/>
+      <point x="873" y="69" type="line"/>
+      <point x="934" y="2"/>
+      <point x="1030" y="-30"/>
+      <point x="1143" y="-30" type="curve" smooth="yes"/>
+      <point x="1335" y="-30"/>
+      <point x="1472" y="92"/>
+      <point x="1472" y="267" type="curve" smooth="yes"/>
+      <point x="1472" y="394"/>
+      <point x="1399" y="517"/>
+      <point x="1282" y="527" type="curve"/>
+      <point x="1370" y="550"/>
+      <point x="1432" y="643"/>
+      <point x="1432" y="723" type="curve" smooth="yes"/>
+      <point x="1432" y="824"/>
+      <point x="1364" y="930"/>
+    </contour>
   </outline>
   <lib>
     <dict>
       <key>public.markColor</key>
-      <string>0.99,0.62,0.11,1</string>
+      <string>0.97,1,0,1</string>
     </dict>
   </lib>
 </glyph>

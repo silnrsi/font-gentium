@@ -6,8 +6,10 @@
   <anchor x="371" y="1442" name="U"/>
   <outline>
     <contour>
+      <point x="333" y="602" type="curve" smooth="yes"/>
+      <point x="525" y="602"/>
       <point x="662" y="714"/>
-      <point x="662" y="849" type="curve" smooth="yes"/>
+      <point x="662" y="849" type="curve"/>
       <point x="662" y="946"/>
       <point x="589" y="1029"/>
       <point x="472" y="1039" type="curve"/>
@@ -49,8 +51,6 @@
       <point x="55" y="703" type="line"/>
       <point x="139" y="634"/>
       <point x="260" y="602"/>
-      <point x="333" y="602" type="curve" smooth="yes"/>
-      <point x="525" y="602"/>
     </contour>
   </outline>
 </glyph>
