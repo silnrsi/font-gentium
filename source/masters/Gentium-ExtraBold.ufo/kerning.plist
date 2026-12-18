@@ -927,6 +927,8 @@
   <dict>
     <key>public.kern2.RCapDiagA</key>
     <integer>-160</integer>
+    <key>public.kern2.RCapDiagW</key>
+    <integer>-50</integer>
     <key>public.kern2.RCapRound</key>
     <integer>-30</integer>
     <key>public.kern2.RCapTopS</key>
@@ -1385,6 +1387,8 @@
     <integer>-20</integer>
     <key>public.kern2.RSmDiagTrndV</key>
     <integer>-110</integer>
+    <key>public.kern2.RSmDiagV</key>
+    <integer>-30</integer>
     <key>public.kern2.RSmRound</key>
     <integer>-30</integer>
     <key>public.kern2.RSmRoundDesc</key>
