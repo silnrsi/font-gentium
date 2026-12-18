@@ -6,21 +6,24 @@
   <anchor x="645" y="1320" name="U"/>
   <outline>
     <contour>
-      <point x="1238" y="992" type="curve" smooth="yes"/>
-      <point x="1271" y="1228"/>
-      <point x="1135" y="1290"/>
+      <point x="1243" y="1059" type="curve" smooth="yes"/>
+      <point x="1243" y="1240"/>
+      <point x="1120" y="1290"/>
       <point x="993" y="1290" type="curve" smooth="yes"/>
       <point x="817" y="1290"/>
       <point x="695" y="1207"/>
       <point x="535" y="1087" type="curve"/>
       <point x="548" y="1245" type="line"/>
       <point x="510" y="1290" type="line"/>
-      <point x="427" y="1253"/>
-      <point x="253" y="1230"/>
+      <point x="427" y="1257"/>
+      <point x="253" y="1226"/>
       <point x="159" y="1210" type="curve"/>
       <point x="147" y="1130" type="line"/>
-      <point x="273" y="1124"/>
-      <point x="273" y="1101"/>
+      <point x="242" y="1126"/>
+      <point x="265" y="1111"/>
+      <point x="265" y="1063" type="curve" smooth="yes"/>
+      <point x="265" y="1046"/>
+      <point x="263" y="1026"/>
       <point x="259" y="1001" type="curve" smooth="yes"/>
       <point x="71" y="-335" type="line" smooth="yes"/>
       <point x="68" y="-358"/>
@@ -33,20 +36,20 @@
       <point x="338" y="-356"/>
       <point x="341" y="-335" type="curve" smooth="yes"/>
       <point x="406" y="128" type="line"/>
-      <point x="1019" y="487"/>
-      <point x="1203" y="740"/>
+      <point x="738" y="322"/>
+      <point x="1243" y="643"/>
     </contour>
     <contour>
-      <point x="954" y="926" type="curve" smooth="yes"/>
-      <point x="921" y="695"/>
-      <point x="805" y="554"/>
+      <point x="958" y="976" type="curve" smooth="yes"/>
+      <point x="958" y="677"/>
+      <point x="676" y="461"/>
       <point x="428" y="283" type="curve"/>
       <point x="518" y="920" type="line"/>
       <point x="630" y="1032"/>
       <point x="735" y="1115"/>
       <point x="833" y="1115" type="curve" smooth="yes"/>
-      <point x="902" y="1115"/>
-      <point x="975" y="1079"/>
+      <point x="894" y="1115"/>
+      <point x="958" y="1087"/>
     </contour>
   </outline>
 </glyph>
